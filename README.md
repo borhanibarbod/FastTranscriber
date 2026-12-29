@@ -1,5 +1,7 @@
 # FastTranscriber
 
+<img src="assets/fasttranscriber.png" alt="FastTranscriber app icon" width="96" align="right" />
+
 **Local speech-to-text for Windows.**
 
 FastTranscriber turns audio and video recordings into searchable text and subtitles. I built it for people who need to transcribe lectures, interviews and long recordings on their own computers without sending their media to a cloud transcription service.
