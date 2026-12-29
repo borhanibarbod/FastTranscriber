@@ -33,7 +33,7 @@ You do not need Python, programming knowledge or a cloud account to use the desk
 
 ### Install and open the app
 
-If you have the Windows installer supplied by the publisher:
+[Download the Windows x64 installer (version 0.8.7)](https://github.com/borhanibarbod/FastTranscriber/releases/download/v0.8.7/FastTranscriber-0.8.7-Setup.exe). The [release page](https://github.com/borhanibarbod/FastTranscriber/releases/tag/v0.8.7) also contains third-party reference materials; only the Setup file is needed for installation.
 
 1. Double-click `FastTranscriber-0.8.7-Setup.exe`.
 2. Follow the installation wizard. Choose an installation folder or keep the default.
