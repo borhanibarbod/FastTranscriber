@@ -8,6 +8,8 @@ I built FastTranscriber because I wanted a quick way to turn my recorded online 
 
 ![FastTranscriber workspace with queue and transcription settings](assets/screenshots/workspace.webp)
 
+[**User Guide — installation, settings and step-by-step transcription**](docs/USER_GUIDE.md)
+
 ## Features
 
 - Batch transcription with a file queue and optional automatic start.
@@ -40,9 +42,9 @@ Choose a Whisper model based on the recording and available hardware. Adjust the
 | [![Whisper model manager](assets/screenshots/model-manager.webp)](assets/screenshots/model-manager.webp) | [![Appearance and accessibility preferences](assets/screenshots/appearance.webp)](assets/screenshots/appearance.webp) |
 
 <details>
-<summary>Focus mode</summary>
+<summary>Workspace with the settings panel hidden</summary>
 
-![Expanded workspace in Focus mode](assets/screenshots/focus-mode.webp)
+![Expanded workspace with the settings panel hidden](assets/screenshots/focus-mode.webp)
 
 </details>
 
@@ -67,6 +69,8 @@ flowchart LR
 - A compatible NVIDIA GPU and driver for optional CUDA acceleration. CPU mode works without an NVIDIA GPU.
 
 ## Getting started
+
+New to transcription? Read the [illustrated User Guide](docs/USER_GUIDE.md).
 
 1. Open FastTranscriber and choose a Whisper model. Tiny or Base is a good starting point for CPU use.
 2. Add audio or video files and choose the output formats.
