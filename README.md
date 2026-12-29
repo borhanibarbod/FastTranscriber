@@ -8,7 +8,7 @@ I built FastTranscriber because I wanted a quick way to turn my recorded online 
 
 ![FastTranscriber workspace with queue and transcription settings](assets/screenshots/workspace.webp)
 
-[**User Guide — installation, settings and step-by-step transcription**](docs/USER_GUIDE.md)
+[**Download for Windows x64**](https://github.com/borhanibarbod/FastTranscriber/releases/download/v0.8.7/FastTranscriber-0.8.7-Setup.exe) · [User Guide](docs/USER_GUIDE.md) · [Release notes](https://github.com/borhanibarbod/FastTranscriber/releases/tag/v0.8.7)
 
 ## Features
 
